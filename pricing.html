@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Packages | Abdullah</title>
+
+    <link rel="stylesheet" href="pricing.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            A<span>.</span>
+        </a>
+
+        <a href="index.html" class="back">
+            ← Back to Portfolio
+        </a>
+
+    </nav>
+
+
+    <main>
+
+        <section class="pricing-hero">
+
+            <span class="eyebrow">
+                PORTFOLIO SERVICES
+            </span>
+
+            <h1>
+                Choose your
+                <span>Portfolio.</span>
+            </h1>
+
+            <p>
+                Professional, responsive and modern portfolios
+                designed to showcase your work.
+            </p>
+
+        </section>
+
+
+        <!-- PACKAGES -->
+
+        <section class="packages">
+
+            <!-- STARTER -->
+
+            <article class="package">
+
+                <div class="package-top">
+                    <span>01</span>
+                    <h2>Starter</h2>
+                    <p>For a simple professional presence.</p>
+                </div>
+
+                <div class="price">
+                    <strong>500</strong>
+                    <span>EGP</span>
+                </div>
+
+                <ul>
+
+                    <li>✓ One-page portfolio</li>
+                    <li>✓ Responsive design</li>
+                    <li>✓ About section</li>
+                    <li>✓ Skills section</li>
+                    <li>✓ Contact section</li>
+                    <li>✓ WhatsApp contact button</li>
+
+                </ul>
+
+                <button
+                    class="choose-btn"
+                    data-package="Starter"
+                    data-price="500"
+                >
+                    Choose Starter
+                </button>
+
+            </article>
+
+
+            <!-- PRO -->
+
+            <article class="package featured">
+
+                <div class="popular">
+                    MOST POPULAR
+                </div>
+
+                <div class="package-top">
+                    <span>02</span>
+                    <h2>Pro</h2>
+                    <p>For developers who want to stand out.</p>
+                </div>
+
+                <div class="price">
+                    <strong>850</strong>
+                    <span>EGP</span>
+                </div>
+
+                <ul>
+
+                    <li>✓ Everything in Starter</li>
+                    <li>✓ Multiple portfolio sections</li>
+                    <li>✓ Projects showcase</li>
+                    <li>✓ Smooth animations</li>
+                    <li>✓ Modern UI design</li>
+                    <li>✓ WhatsApp ordering</li>
+                    <li>✓ Mobile optimization</li>
+
+                </ul>
+
+                <button
+                    class="choose-btn"
+                    data-package="Pro"
+                    data-price="850"
+                >
+                    Choose Pro
+                </button>
+
+            </article>
+
+
+            <!-- ULTIMATE -->
+
+            <article class="package">
+
+                <div class="package-top">
+                    <span>03</span>
+                    <h2>Ultimate</h2>
+                    <p>A fully customized portfolio experience.</p>
+                </div>
+
+                <div class="price">
+                    <strong>1300</strong>
+                    <span>EGP</span>
+                </div>
+
+                <ul>
+
+                    <li>✓ Everything in Pro</li>
+                    <li>✓ Fully custom design</li>
+                    <li>✓ Additional pages</li>
+                    <li>✓ Advanced animations</li>
+                    <li>✓ Custom project sections</li>
+                    <li>✓ Advanced responsive design</li>
+                    <li>✓ More customization</li>
+
+                </ul>
+
+                <button
+                    class="choose-btn"
+                    data-package="Ultimate"
+                    data-price="1300"
+                >
+                    Choose Ultimate
+                </button>
+
+            </article>
+
+        </section>
+
+
+        <!-- ADDONS -->
+
+        <section class="addons">
+
+            <div class="section-heading">
+
+                <span>OPTIONAL</span>
+
+                <h2>
+                    Add something extra.
+                </h2>
+
+            </div>
+
+
+            <label class="addon">
+
+                <input
+                    type="checkbox"
+                    data-addon="Extra Page"
+                    data-price="150"
+                >
+
+                <div>
+                    <strong>Extra Page</strong>
+                    <p>Add another page to your portfolio.</p>
+                </div>
+
+                <b>+150 EGP</b>
+
+            </label>
+
+
+            <label class="addon">
+
+                <input
+                    type="checkbox"
+                    data-addon="Extra Revision"
+                    data-price="100"
+                >
+
+                <div>
+                    <strong>Extra Revision</strong>
+                    <p>One additional revision after delivery.</p>
+                </div>
+
+                <b>+100 EGP</b>
+
+            </label>
+
+
+            <label class="addon">
+
+                <input
+                    type="checkbox"
+                    data-addon="Custom Animation"
+                    data-price="200"
+                >
+
+                <div>
+                    <strong>Custom Animation</strong>
+                    <p>Extra visual animations and interactions.</p>
+                </div>
+
+                <b>+200 EGP</b>
+
+            </label>
+
+        </section>
+
+
+        <!-- ORDER -->
+
+        <section class="order-box">
+
+            <span>YOUR ORDER</span>
+
+            <h2 id="selectedPackage">
+                Select a package
+            </h2>
+
+            <div class="total">
+
+                <span>Total</span>
+
+                <strong>
+                    <span id="totalPrice">0</span> EGP
+                </strong>
+
+            </div>
+
+
+            <button
+                id="whatsappBtn"
+                class="whatsapp-btn"
+                disabled
+            >
+                Order via WhatsApp ↗
+            </button>
+
+            <p class="order-note">
+                Your order details will be sent directly through WhatsApp.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 Abdullah — Portfolio Services
+        </p>
+
+    </footer>
+
+
+    <script src="pricing.js"></script>
+
+</body>
+</html>
